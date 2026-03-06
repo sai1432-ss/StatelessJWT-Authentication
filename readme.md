@@ -26,8 +26,8 @@ Ensure you have installed:
 ## 📥 Clone Repository
 
 ```bash
-git clone <your-repository-url>
-cd SECUREJWTAUTHENTICATIONSERVICE
+git clone https://github.com/sai1432-ss/StatelessJWT-Authentication
+cd StatelessJWT-Authentication
 ```
 
 ---
